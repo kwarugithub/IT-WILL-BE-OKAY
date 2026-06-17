@@ -1,0 +1,393 @@
+I've integrated your new qualifications into a redesigned portfolio with:
+
+* A professional **blue-and-pink color scheme**
+* Better spacing and typography
+* New **Skills & Certifications** section
+* Enhanced **About Me** section
+* Improved project cards
+* Responsive design for mobile devices
+* Professional cards for each certification/course
+* Retained all your original information
+
+Simply replace your current HTML file with the code below and refresh your browser in Visual Studio Code.
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Staffrone Ochieng Otieno | ICT & Cybersecurity Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#f4f8ff;
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    background:linear-gradient(135deg,#0b4f9c,#1f75fe,#ff66b2);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    background:white;
+    text-align:center;
+    padding:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    text-decoration:none;
+    color:#0b4f9c;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff66b2;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+h2{
+    color:#0b4f9c;
+    margin-bottom:20px;
+    border-left:5px solid #ff66b2;
+    padding-left:15px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom:25px;
+}
+
+.card h3{
+    color:#0b4f9c;
+    margin-bottom:10px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:20px;
+}
+
+.skill-card{
+    background:white;
+    border-left:6px solid #ff66b2;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.skill-card h3{
+    color:#0b4f9c;
+    margin-bottom:10px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.contact{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.contact a{
+    color:#0b4f9c;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    color:#ff66b2;
+}
+
+footer{
+    background:#0b4f9c;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2rem;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Staffrone Ochieng Otieno</h1>
+    <p>ICT Graduate | Cybersecurity Enthusiast | IT Support Professional</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills & Certifications</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+
+```
+<div class="card">
+     <p>
+            I am an ICT professional with a strong foundation in IT support, cybersecurity, hardware maintenance, and networking. 
+            I hold certifications including ITIL Foundation (v5), CompTIA A+ (1000 Part 1 & 2), CyberOps Associate, and Cisco Certified Cybersecurity Specialist – Cybersecurity Core. 
+            My training spans operating systems support across Windows, macOS, and mobile platforms, IT customer support, hardware upgrades, security and connectivity troubleshooting, endpoint security, and computer hardware basics. 
+            I have hands on experience in help desk operations, remote technical support, and effective communication with both technical and non technical users. 
+            Through practical labs and cybersecurity courses, I developed skills in threat detection, intrusion analysis, risk assessment, and network monitoring using industry standard tools such as Security Onion and Cisco Packet. 
+            Additionally, I possess knowledge of virtualization, cloud computing, automation, and DevOps principles, enabling me to deliver secure, reliable, and efficient technology solutions in modern IT environments.
+        </p>
+
+    <br>
+
+    <p>
+        Through professional certifications and hands-on technical training,
+        I have developed strong problem-solving skills and the ability to
+        provide secure, reliable, and efficient technology solutions.
+    </p>
+
+    <br>
+
+    <h3>Professional Certifications</h3>
+
+    <ul>
+        <li>CompTIA A+ (Part 1)</li>
+        <li>Diploma in Information Technology Support</li>
+        <li>Diploma in Cybersecurity</li>
+        <li>CyberOps Associate</li>
+        <li>Cisco Certified Cybersecurity Specialist – Cybersecurity Core</li>
+    </ul>
+</div>
+```
+
+</section>
+
+<section id="skills">
+    <h2>Skills & Certifications</h2>
+
+```
+<div class="skills-grid">
+
+    <div class="skill-card">
+        <h3>Operating Systems Support</h3>
+        <p>
+            Demonstrated proficiency in troubleshooting and resolving issues
+            across Windows, macOS, and mobile operating systems. Possess
+            foundational knowledge in virtualization and cloud computing,
+            preparing for entry-level IT support roles while strengthening
+            both technical and customer service skills.
+        </p>
+    </div>
+
+    <div class="skill-card">
+        <h3>IT Customer Support Basics</h3>
+        <p>
+            Acquired foundational knowledge in help desk operations,
+            customer service, remote troubleshooting, and the use of
+            industry-standard support tools. Able to communicate technical
+            concepts clearly to non-technical users.
+        </p>
+    </div>
+
+    <div class="skill-card">
+        <h3>Hardware and Upgrade Support</h3>
+        <p>
+            Gained practical experience in computer hardware safety,
+            troubleshooting, installation, maintenance, upgrades,
+            identifying ports and cables, and performing essential
+            computer repairs.
+        </p>
+    </div>
+
+    <div class="skill-card">
+        <h3>Security and Connectivity Support</h3>
+        <p>
+            Developed practical skills in device setup, connectivity
+            troubleshooting, networking fundamentals, cybersecurity
+            awareness, social engineering prevention, and data protection.
+        </p>
+    </div>
+
+    <div class="skill-card">
+        <h3>Computer Hardware Basics</h3>
+        <p>
+            Acquired fundamental knowledge of computer systems and mobile
+            devices, including installation, repair, upgrades, and basic
+            troubleshooting techniques.
+        </p>
+    </div>
+
+    <div class="skill-card">
+        <h3>Endpoint Security</h3>
+        <p>
+            Developed a broad understanding of network security principles,
+            operating systems security, and endpoint protection mechanisms.
+        </p>
+    </div>
+
+    <div class="skill-card">
+        <h3>CyberOps Associate</h3>
+        <p>
+            Developed Security Operations knowledge and analytical skills
+            through intrusion detection, threat monitoring, and over
+            30 hours of hands-on cybersecurity labs using Security Onion,
+            ELK Stack, Virtual Machines, and Cisco Packet Tracer.
+        </p>
+    </div>
+
+    <div class="skill-card">
+        <h3>Cisco Certified Cybersecurity Specialist – Cybersecurity Core</h3>
+        <p>
+            Demonstrated expertise in cybersecurity fundamentals,
+            automation, orchestration, risk analysis, threat modeling,
+            playbooks, DevOps principles, and cybersecurity processes.
+        </p>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+```
+<div class="projects">
+
+    <div class="project-card">
+        <h3>Cybersecurity Risk Assessment</h3>
+        <p>
+            Conducted vulnerability assessments and documented security
+            recommendations for a simulated enterprise environment.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>IT Support Ticketing System</h3>
+        <p>
+            Designed and implemented a basic helpdesk solution for
+            tracking and resolving technical support requests.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>Network Monitoring Lab</h3>
+        <p>
+            Configured and monitored network traffic using cybersecurity
+            tools to identify threats and improve network visibility.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>Hardware Upgrade & Maintenance</h3>
+        <p>
+            Performed PC hardware upgrades, troubleshooting, preventive
+            maintenance, and system optimization activities.
+        </p>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+```
+<div class="contact">
+    <p><strong>Email:</strong>
+    <a href="mailto:staffroneochieng02@gmail.com">
+    staffroneochieng02@gmail.com</a></p>
+
+    <p><strong>Phone:</strong>
+    <a href="tel:0113029352">0113029352</a></p>
+
+    <p><strong>LinkedIn:</strong>
+    <a href="https://www.linkedin.com/in/staffrone-otieno-17a885407" target="_blank">
+    linkedin.com/in/staffrone-otieno-17a885407
+    </a></p>
+
+    <p><strong>GitHub:</strong>
+    <a href="https://github.com/yourusername" target="_blank">
+    github.com/yourusername
+    </a></p>
+</div>
+```
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Staffrone Ochieng Otieno. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
+One additional recommendation: replace `github.com/yourusername` with your actual GitHub profile and add a professional passport photo just below your name in the header. That single change will make the portfolio look significantly more credible to recruiters and hiring managers.
